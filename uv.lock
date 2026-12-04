@@ -739,7 +739,7 @@ wheels = [
 
 [[package]]
 name = "yospos"
-version = "3.0.111"
+version = "3.0.112"
 source = { editable = "." }
 dependencies = [
     { name = "typer" },
